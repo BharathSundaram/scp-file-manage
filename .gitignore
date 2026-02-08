@@ -1,0 +1,10 @@
+# Add this file to .gitignore to avoid committing sensitive information
+config.json
+*.pyc
+__pycache__/
+downloads/
+dwnd_fld/
+.venv/
+venv/
+*.log
+.DS_Store
