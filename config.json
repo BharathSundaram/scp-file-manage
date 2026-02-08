@@ -1,0 +1,38 @@
+{
+  "scp_servers": [
+    {
+      "name": "terra",
+      "host": "10.136.54.31",
+      "port": 22,
+      "username": "bbuadmin",
+      "password": "Admin@123",
+      "key_file": ""
+    },
+    {
+      "name": "rafale",
+      "host": "10.196.51.10",
+      "port": 22,
+      "username": "bbuadmin",
+      "password": "Admin@123",
+      "key_file": ""
+    }
+  ],
+ "modules": {
+  "bbu": "/var/log/pw-share/pods/bbu/",
+  "certmgr": "/var/log/pw-share/pods/certmgr/",
+  "ciph-app": "/var/log/pw-share/pods/ciph-app/",
+  "cpa": "/var/log/pw-share/pods/cpa/0CCCA/",
+  "fhsrv": "/var/log/pw-share/pods/fhsrv/fhsrv01/",
+  "icc": "/var/log/pw-share/pods/icc/icc/",
+  "ioservice": "/var/log/pw-share/pods/ioservice/ioservice/",
+  "mdt": "/var/log/pw-share/pods/mdt/",
+  "mpa": "/var/log/pw-share/pods/mpa/",
+  "netcon": "/var/log/pw-share/pods/netcon/",
+  "phy": "/var/log/pw-share/pods/phy/phynode*/",
+  "ptpmgr": "/var/log/pw-share/pods/ptpmgr/",
+  "rscmgr": "/var/log/pw-share/pods/rscmgr/",
+  "stack": "/var/log/pw-share/pods/stack/vnode*/",
+  "wct": "/var/log/pw-share/pods/wct/"
+},
+  "local_download_base": "./dwnd_fld"
+}
